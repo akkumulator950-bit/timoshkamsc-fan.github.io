@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- Основные метатеги -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Критические метатеги для SEO -->
+    <title>Тимошка из Москвы | YouTube, проекты, контент</title>
+    <meta name="description" content="Тимошка из Москвы — ютубер, создатель языка Сибилевец, автор контента про Minecraft и AI-песен. Все ссылки и проекты в одном каталоге.">
+    <meta name="keywords" content="Тимошка из Москвы, Тимофей Сибилев, Сибилевец, YouTube, Minecraft, Suno AI, ютубер, создатель языка">
+    
+    <!-- Open Graph метатеги -->
+    <meta property="og:title" content="Тимошка из Москвы — Майнкрафт энтузиаст">
+    <meta property="og:description" content="Все проекты и ссылки Тимошки из Москвы: YouTube, AI-песни, Minecraft, язык Сибилевец">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Дополнительные метатеги -->
+    <meta name="author" content="Алёна Рыжова">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Стили и шрифты -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Базовые стили и сброс */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a237e;      /* Темно-синий */
+            --secondary: #283593;     /* Синий */
+            --accent: #c62828;        /* Красный акцент */
+            --accent-light: #ff5252;  /* Светло-красный */
+            --text: #2d3748;
+            --text-light: #718096;
+            --background: #ffffff;
+            --surface: #f8fafc;
+            --border: #e2e8f0;
+            --youtube: #ff0000;
+            --minecraft: #5e7c16;
+            --ai: #9c27b0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Навигация */
+        .main-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(26, 35, 126, 0.2);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.2rem 0;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            border: 3px solid white;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+        }
+
+        .nav-link:hover {
+            color: white;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Герой секция */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 6rem 0 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="rgba(255,255,255,0.03)" d="M0,0 L100,0 L100,100 Z"/></svg>');
+            background-size: cover;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+            position: relative;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.9;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+            position: relative;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--accent-light);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Секции */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Карточки проектов */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .project-card {
+            background: var(--surface);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border-color: var(--accent);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: white;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .project-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .project-content {
+            padding: 2.5rem;
+        }
+
+        .project-description {
+            color: var(--text);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .project-stats {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .project-stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            background: var(--background);
+            border-radius: 8px;
+            min-width: 100px;
+            border: 1px solid var(--border);
+        }
+
+        .project-stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .project-stat-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .project-link {
+            display: block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-align: center;
+            transition: background 0.3s ease;
+            margin-top: 1.5rem;
+        }
+
+        .project-link:hover {
+            background: var(--accent-light);
+        }
+
+        .project-link i {
+            margin-right: 0.5rem;
+        }
+
+        /* Таплинк баннер */
+        .taplink-banner {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .taplink-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="rgba(255,255,255,0.05)" d="M0,50 Q50,0 100,50 T200,50" vector-effect="non-scaling-stroke"/></svg>');
+            background-size: cover;
+        }
+
+        .taplink-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .taplink-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .taplink-url {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 1.2rem;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            word-break: break-all;
+            position: relative;
+        }
+
+        .taplink-button {
+            display: inline-block;
+            background: white;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            position: relative;
+            border: 3px solid transparent;
+        }
+
+        .taplink-button:hover {
+            background: transparent;
+            color: white;
+            border-color: white;
+            transform: translateY(-3px);
+        }
+
+        /* Секция ссылок */
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .link-item {
+            background: var(--surface);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .link-item:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+        }
+
+        .link-title {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .link-title i {
+            color: var(--accent);
+        }
+
+        .link-url {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-family: 'Roboto Mono', monospace;
+            margin: 0.75rem 0;
+            word-break: break-all;
+            padding: 0.5rem;
+            background: var(--background);
+            border-radius: 6px;
+        }
+
+        .link-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: background 0.3s ease;
+            margin-top: 0.5rem;
+        }
+
+        .link-button:hover {
+            background: var(--accent-light);
+        }
+
+        /* Информация об авторе каталога */
+        .author-section {
+            background: linear-gradient(135deg, var(--surface) 0%, #f1f5f9 100%);
+            border-radius: 20px;
+            padding: 4rem;
+            margin: 4rem 0;
+            border: 2px solid var(--border);
+            text-align: center;
+        }
+
+        .author-title {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .author-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .author-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .author-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1rem;
+        }
+
+        .author-label {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .author-value {
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+
+        /* Футер */
+        .main-footer {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 4rem 0 3rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-logo {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .footer-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-subtitle {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.2);
+            margin: 2rem 0;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+            
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1rem 0;
+            }
+            
+            .nav-links {
+                gap: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .hero-stats {
+                gap: 2rem;
+            }
+            
+            .section {
+                padding: 3rem 0;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            
+            .project-stat {
+                min-width: 80px;
+                padding: 0.75rem;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .taplink-banner {
+                padding: 2rem 1.5rem;
+            }
+            
+            .taplink-title {
+                font-size: 1.8rem;
+            }
+            
+            .author-section {
+                padding: 2rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+            
+            .project-content {
+                padding: 1.5rem;
+            }
+            
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .author-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Плавная прокрутка */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Утилиты */
+        .text-center { text-align: center; }
+        .mb-1 { margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 2rem; }
+        .mt-1 { margin-top: 1rem; }
+        .mt-2 { margin-top: 2rem; }
+        .separator {
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--border), transparent);
+            margin: 3rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <div class="logo-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div>
+                        <div class="brand-name">Тимошка из Москвы</div>
+                        <div style="font-size: 0.9rem; opacity: 0.9;">Майнкрафт энтузиаст</div>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="#projects" class="nav-link">Проекты</a>
+                    <a href="#links" class="nav-link">Все ссылки</a>
+                    <a href="#about" class="nav-link">Об авторе каталога</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Тимошка из Москвы</h1>
+            <p class="hero-subtitle">YouTube-создатель, разработчик языка Сибилевец, автор контента про Minecraft и AI-песни</p>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">17.7K+</div>
+                    <div class="stat-label">Подписчиков YouTube</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Активных канала</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">2024</div>
+                    <div class="stat-label">Создал Сибилевец</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">Лет создателю</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основные проекты -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Основные проекты</h2>
+                <p class="section-subtitle">Ключевые направления деятельности и творчества Тимошки</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- YouTube канал -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon" style="background: var(--youtube);">
+                            <i class="fab fa-youtube"></i>
+                        </div>
+                        <div>
+                            <div class="project-title">YouTube канал</div>
+                            <div style="opacity: 0.9; font-size: 0.95rem;">Контент про Minecraft</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Основной YouTube-канал с геймплеем Minecraft, проектами и развлекательным контентом. Один из самых популярных каналов автора.</p>
+                        
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <div class="project-stat-number">17.7K+</div>
+                                <div class="project-stat-label">Подписчиков</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">550+</div>
+                                <div class="project-stat-label">Просмотры песни</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">3+</div>
+                                <div class="project-stat-label">Лет на YouTube</div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <div class="project-stat-number">3</div>
+                                <div class="project-stat-label">Канала</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">18.8K</div>
+                                <div class="project-stat-label">Основной канал</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">42</div>
+                                <div class="project-stat-label">Creator канал</div>
+                            </div>
+                        </div>
+                        
+                        <a href="https://www.youtube.com/channel/UCrjrnsVgcgJJiV4En4ONoDA" target="_blank" class="project-link">
+                            <i class="fab fa-youtube"></i> Перейти на YouTube
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Язык Сибилевец -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon" style="background: var(--primary);">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div>
+                            <div class="project-title">Язык Сибилевец</div>
+                            <div style="opacity: 0.9; font-size: 0.95rem;">Упрощённый русский язык</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Инновационный лингвистический проект — упрощённая версия русского языка с 3 правилами грамматики и 26 буквами. Создан в 2025 году.</p>
+                        
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <div class="project-stat-number">3</div>
+                                <div class="project-stat-label">Правила</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">26</div>
+                                <div class="project-stat-label">Буквы</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">5 мин</div>
+                                <div class="project-stat-label">На изучение</div>
+                            </div>
+                        </div>
+                        
+                        <p class="project-description" style="font-size: 0.9rem; color: var(--text-light);">
+                            <i class="fas fa-info-circle" style="color: var(--accent);"></i> Проект включает официальный сайт, Telegram-сообщество, петицию в Duolingo и обучающие материалы.
+                        </p>
+                        
+                        <a href="https://timoshamoscow.github.io/sibylevec-site.github.io/" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Официальный сайт
+                        </a>
+                    </div>
+                </div>
+
+                <!-- AI-песни и Suno -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon" style="background: var(--ai);">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div>
+                            <div class="project-title">AI-песни на Suno</div>
+                            <div style="opacity: 0.9; font-size: 0.95rem;">Нейросетевые композиции</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-description">Создание песен с помощью нейросети Suno AI. Одна из песен набрала более 550 просмотров на YouTube и посвящена каналу про Minecraft.</p>
+                        
+                        <div class="project-stats">
+                            <div class="project-stat">
+                                <div class="project-stat-number">550+</div>
+                                <div class="project-stat-label">Просмотров</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">1 год</div>
+                                <div class="project-stat-label">Назад выпущена</div>
+                            </div>
+                            <div class="project-stat">
+                                <div class="project-stat-number">AI</div>
+                                <div class="project-stat-label">Нейросеть</div>
+                            </div>
+                        </div>
+                        
+                        <p class="project-description" style="font-style: italic; color: var(--text-light);">
+                            "Тимошка мой друг из Москвы<br>
+                            В кубическом мире он всегда в плаву<br>
+                            Снимает про блоки крутые дела<br>
+                            Майнкрафт его стихийная волна..."
+                        </p>
+                        
+                        <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                            <a href="https://suno.com/song/21076ae8-10f2-455e-8e09-77cb9c92013a" target="_blank" class="project-link" style="flex: 1; background: var(--ai);">
+                                <i class="fas fa-headphones"></i> Слушать на Suno
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=fB62eKYxLig" target="_blank" class="project-link" style="flex: 1; background: var(--youtube);">
+                                <i class="fab fa-youtube"></i> Смотреть клип
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Таплинк баннер -->
+    <section class="section">
+        <div class="container">
+            <div class="taplink-banner">
+                <div class="taplink-icon">
+                    <i class="fas fa-link"></i>
+                </div>
+                <h2 class="taplink-title">Все ссылки в одном месте</h2>
+                <p style="font-size: 1.1rem; opacity: 0.95; max-width: 600px; margin: 0 auto; position: relative;">
+                    Официальный таплинк Тимошки со всеми актуальными ссылками на проекты, соцсети и ресурсы
+                </p>
+                <div class="taplink-url">taplink.cc/timoshamoscow</div>
+                <a href="https://taplink.cc/timoshamoscow" target="_blank" class="taplink-button">
+                    <i class="fas fa-external-link-alt"></i> Открыть все ссылки
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Все ссылки -->
+    <section class="section" id="links">
+        <div class="container">
+            <div class="section-header">
+                <h2>Все ссылки и ресурсы</h2>
+                <p class="section-subtitle">Полный каталог всех известных ссылок, связанных с Тимошкой из Москвы</p>
+            </div>
+
+            <div class="links-grid">
+                <!-- Основной YouTube -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fab fa-youtube"></i> Основной YouTube канал
+                    </h3>
+                    <p>Канал про Minecraft с геймплеем и проектами. Более 17.7 тысяч подписчиков.</p>
+                    <div class="link-url">https://www.youtube.com/channel/UCrjrnsVgcgJJiV4En4ONoDA</div>
+                    <a href="https://www.youtube.com/channel/UCrjrnsVgcgJJiV4En4ONoDA" target="_blank" class="link-button">
+                        <i class="fab fa-youtube"></i> Перейти
+                    </a>
+                </div>
+
+                <!-- Дополнительные каналы -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-broadcast-tower"></i> Дополнительные каналы
+                    </h3>
+                    <p>Все YouTube-каналы Тимошки: основной, live-трансляции и creator-канал.</p>
+                    <div class="link-url">@Timosha_MoscowOF (18.8K)</div>
+                    <div class="link-url">@Timosha_Moscow_live (16)</div>
+                    <div class="link-url">@Timosha_Moscow_Creator (42)</div>
+                    <a href="https://www.youtube.com/channel/UCrjrnsVgcgJJiV4En4ONoDA" target="_blank" class="link-button">
+                        <i class="fab fa-youtube"></i> Все каналы
+                    </a>
+                </div>
+
+                <!-- Хранилище цифровых ресурсов -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-archive"></i> Хранилище ресурсов
+                    </h3>
+                    <p>GitHub Pages с статьями и проектами, включая описание канала про Minecraft.</p>
+                    <div class="link-url">https://timoshamoscow.github.io/hranilishe.github.io/</div>
+                    <a href="https://timoshamoscow.github.io/hranilishe.github.io/?article=1&redirected=true" target="_blank" class="link-button">
+                        <i class="fas fa-external-link-alt"></i> Открыть
+                    </a>
+                </div>
+
+                <!-- Песня на Suno -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-music"></i> Песня "Тимошка из Москвы"
+                    </h3>
+                    <p>AI-песня, созданная нейросетью Suno, посвящённая каналу про Minecraft.</p>
+                    <div class="link-url">https://suno.com/song/21076ae8-10f2-455e-8e09-77cb9c92013a</div>
+                    <a href="https://suno.com/song/21076ae8-10f2-455e-8e09-77cb9c92013a" target="_blank" class="link-button">
+                        <i class="fas fa-headphones"></i> Слушать
+                    </a>
+                </div>
+
+                <!-- YouTube клип -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-video"></i> Клип на YouTube
+                    </h3>
+                    <p>Видеоклип с песней про Тимошку из Москвы, набравший более 550 просмотров.</p>
+                    <div class="link-url">https://www.youtube.com/watch?v=fB62eKYxLig</div>
+                    <a href="https://www.youtube.com/watch?v=fB62eKYxLig" target="_blank" class="link-button">
+                        <i class="fab fa-youtube"></i> Смотреть
+                    </a>
+                </div>
+
+                <!-- Новый клип 2025 -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-film"></i> Новый клип 2025
+                    </h3>
+                    <p>Новое видео "Тимошка из Москвы - НОВЫЙ КЛИП 2025! • Майнкрафт"</p>
+                    <div class="link-url">https://www.youtube.com/watch?v=8fnJHIv0avY</div>
+                    <a href="https://www.youtube.com/watch?v=8fnJHIv0avY" target="_blank" class="link-button">
+                        <i class="fas fa-play-circle"></i> Смотреть
+                    </a>
+                </div>
+
+                <!-- Скин для Minecraft -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fas fa-user-astronaut"></i> Скин для Minecraft
+                    </h3>
+                    <p>Официальный скин "Тимошка из Москвы" для игры Minecraft.</p>
+                    <div class="link-url">https://minecraftch.ru/37691-skin-timoshka-iz-moskvy.html</div>
+                    <a href="https://minecraftch.ru/37691-skin-timoshka-iz-moskvy.html" target="_blank" class="link-button">
+                        <i class="fas fa-download"></i> Скачать скин
+                    </a>
+                </div>
+
+                <!-- Pinterest профиль -->
+                <div class="link-item">
+                    <h3 class="link-title">
+                        <i class="fab fa-pinterest"></i> Pinterest профиль
+                    </h3>
+                    <p>Профиль на Pinterest с коллекциями мемов, каналов, сказочного патруля и стримеров.</p>
+                    <div class="link-url">https://in.pinterest.com/timoshamoscowofficial/</div>
+                    <a href="https://in.pinterest.com/timoshamoscowofficial/" target="_blank" class="link-button">
+                        <i class="fab fa-pinterest"></i> Открыть
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Об авторе каталога -->
+    <section class="author-section" id="about">
+        <div class="container">
+            <h2 class="author-title">Об авторе этого каталога</h2>
+            <p style="color: var(--text-light); max-width: 800px; margin: 0 auto 2rem; font-size: 1.1rem;">
+                Этот каталог создан для систематизации информации о Тимошке из Москвы — ютубере и создателе языка Сибилевец. 
+                Все данные собраны из открытых источников в декабре 2025 года.
+            </p>
+            
+            <div class="author-grid">
+                <div class="author-card">
+                    <div class="author-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="author-label">Автор каталога</div>
+                    <div class="author-value">Алёна Рыжова</div>
+                </div>
+                
+                <div class="author-card">
+                    <div class="author-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <div class="author-label">Дата рождения</div>
+                    <div class="author-value">21.06.2010</div>
+                </div>
+                
+                <div class="author-card">
+                    <div class="author-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="author-label">Роль</div>
+                    <div class="author-value">Исследователь проектов</div>
+                </div>
+                
+                <div class="author-card">
+                    <div class="author-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="author-label">Дата создания</div>
+                    <div class="author-value">Декабрь 2025</div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+                <p style="color: var(--text-light); font-size: 0.95rem;">
+                    <i class="fas fa-info-circle" style="color: var(--accent);"></i> 
+                    Этот сайт является неофициальным каталогом ресурсов. Все права на оригинальный контент принадлежат Тимошке из Москвы (Тимофею Сибилеву).
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div>
+                        <div class="footer-title">Тимошка из Москвы</div>
+                        <div class="footer-subtitle">Каталог проектов и ссылок</div>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#projects">Проекты</a>
+                    <a href="#links">Все ссылки</a>
+                    <a href="#about">Об авторе</a>
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Каталог проектов Тимошки из Москвы. Создано с уважением к оригинальному контенту.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.85rem; opacity: 0.7;">
+                    Также смотрите: <a href="https://akkumulator950-bit.github.io/sibilevec-fan.github.io/" style="color: white; text-decoration: underline;">Каталог Сибилевца</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Обновление года в футере
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElements = document.querySelectorAll('.footer-bottom p');
+            if(yearElements.length > 0) {
+                const currentYear = new Date().getFullYear();
+                yearElements[0].innerHTML = yearElements[0].innerHTML.replace('2025', currentYear);
+            }
+            
+            // Анимация кнопок
+            document.querySelectorAll('.project-link, .link-button, .taplink-button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+            
+            // Плавная прокрутка для навигации
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Обновляем URL без перезагрузки
+                        history.pushState(null, null, targetId);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
